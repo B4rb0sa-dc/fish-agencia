@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Wyton Shop | Relatório semanal Fish</title>
+<style>
+:root{color-scheme:light;--ink:#111214;--muted:#555b61;--line:#e1e3e5;--accent:#51428c;--paper:#fff;--white:#fff;--fish:linear-gradient(110deg,#36c5d9,#5a86cb 52%,#8a5ca6)}*{box-sizing:border-box}
+body{margin:0;border-top:5px solid transparent;border-image:var(--fish) 1;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}header,main,footer{max-width:1000px;margin:auto;padding:1.3rem clamp(1.1rem,4vw,2.4rem)}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem}header{border-bottom:1px solid var(--line)}header b{font-size:1.4rem;letter-spacing:.13em}header b span{background:var(--fish);background-clip:text;color:transparent}header img{height:36px;width:auto;display:block}
+.hero{background:white;color:var(--ink);border-bottom:1px solid var(--line);padding:clamp(1.3rem,5vw,3.3rem) 0;margin:1rem 0 2.2rem}
+h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.03;margin-bottom:.8rem;letter-spacing:-.06em}h2{font-size:clamp(1.65rem,4vw,2.4rem);line-height:1.14;letter-spacing:-.04em}
+.eyebrow{font-weight:750;font-size:.76rem;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:.55rem}.hero .eyebrow{color:var(--accent);display:flex;align-items:center;gap:.6rem}.hero .eyebrow::before{content:'';display:block;width:28px;height:3px;background:var(--fish)}
+.dates{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;margin:1.2rem 0 0}.dates span{border:1px solid #a499db;border-radius:2rem;padding:.24rem .7rem;font-size:.88rem}
+section{margin:2.3rem 0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.8rem}.card,.panel{background:var(--white);border:1px solid var(--line);border-radius:1rem;padding:1rem}.card strong{font-size:clamp(1.4rem,3vw,1.9rem);display:block}.caption,small,footer{color:var(--muted)}.scroll{overflow:auto;border:1px solid var(--line);border-radius:1rem;background:white}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem}caption{text-align:left;padding:.8rem 1rem;color:var(--muted)}th,td{padding:.7rem .9rem;border-bottom:1px solid var(--line)}td:not(:first-child),thead th:not(:first-child){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}thead{background:#efedf9}
+.panel p:last-child{margin-bottom:0}.fall{color:#9a3025}.gain{color:#12664b}.neutral{color:var(--muted)}
+@media print{body{background:white}.hero,.card,.panel,table{break-inside:avoid}.hero{color:#181825;background:none;border:1px solid #e3e2ee}.hero .eyebrow{color:var(--accent)}}
+</style>
+</head>
+<body>
+<header><img src="../assets/icon.png" alt="Fish Agência"><small>Relatório de performance</small></header>
+<main>
+<div class="hero"><div class="eyebrow">Wyton Shop / Meta Ads</div><h1>Performance semanal.</h1><p id="headline">Comparativo dos dois períodos.</p><div class="dates"><span>Atual: 20 a 26 nov 2026</span><span>Anterior: 13 a 19 nov 2026</span></div></div>
+<noscript><p>Ative o JavaScript para visualizar a comparação.</p></noscript>
+<div id="report"></div>
+</main>
+<footer><span>Fish Agência</span><span>Wyton Shop · Novembro 2026</span></footer>
+<script type="application/json" id="report-data">{"headline":"Mais cliques, menos visitas ao site. O ponto de atenção está depois do clique.","current":{"spend":936.62,"impressions":24949,"linkClicks":667,"site":{"spend":733.89,"siteClicks":430,"siteVisits":304,"addToCart":8,"metaPurchases":0}},"prior":{"spend":1088.48,"impressions":16459,"linkClicks":638,"site":{"spend":871.81,"siteClicks":395,"siteVisits":409,"addToCart":17,"metaPurchases":1}},"campaigns":[{"name":"Vendas no site · Quadros","current":{"spend":733.89,"linkClicks":430},"prior":{"spend":871.81,"linkClicks":395}},{"name":"Tráfego para o perfil · Instagram","current":{"spend":202.73,"linkClicks":237},"prior":{"spend":216.67,"linkClicks":243}}],"insights":[{"title":"A entrega cresceu, mas a taxa de clique caiu","body":"Com 14,0% menos verba, a conta registrou 51,6% mais impressões e 4,5% mais cliques no link. O CPC caiu de R$ 1,71 para R$ 1,40, mas o CTR recuou de 3,88% para 2,67%. O ganho não veio de um aumento na taxa de clique."},{"title":"O tráfego do site perdeu força depois do clique","body":"A campanha de Quadros teve 430 cliques no link, ante 395, mas as visualizações da página caíram de 409 para 304 (−25,7%). O custo por visualização subiu de R$ 2,13 para R$ 2,41. É um sinal para revisar destino e rastreamento, não uma prova de que o site falhou."},{"title":"O sinal de intenção também caiu","body":"As adições ao carrinho caíram de 16 para 8 em Quadros. No total das campanhas de site foram 17 antes e 8 agora: a Black Friday respondeu por 1 evento no período anterior, sem gasto reportado nos dois recortes. O Meta registrou 1 evento de compra antes e nenhum agora; isso não confirma venda na loja."},{"title":"Perfil: custo por visita praticamente estável","body":"A campanha de Instagram registrou 233 visitas ao perfil, ante 250, com custo de aproximadamente R$ 0,87 por visita nos dois períodos. Esses resultados não entram na análise das campanhas de site."}],"actions":["Abrir a URL final dos anúncios de Quadros no celular, inclusive pelo navegador interno do Instagram. Conferir redirecionamento, carregamento, disponibilidade da coleção e disparo do evento de visualização.","Conciliar o evento de compra de 13–19/11 com os pedidos da loja e validar o funil de carrinho e checkout antes de reportar vendas ou ROAS.","Antes de aumentar a verba, comparar os criativos de Quadros pelo custo por visita à página e pelos eventos de carrinho, não só pelo CPC."],"method":"Fonte: Gerenciador de Anúncios da Meta, exportações no nível de campanha com os mesmos dois recortes de sete dias completos. Métricas da conta somam as campanhas com entrega; o funil exclui tráfego ao perfil. Valor de compra, pedidos confirmados, checkout e visualizações de produto não foram verificados. A razão entre visitas e cliques não é uma taxa de usuários e pode refletir diferenças de mensuração e atribuição."}</script>
+<script>
+'use strict';
+const d=JSON.parse(document.querySelector('#report-data').textContent), root=document.querySelector('#report');
+const money=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+const integer=new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0});
+const decimal=new Intl.NumberFormat('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+const isnum=x=>typeof x==='number'&&Number.isFinite(x)&&x>=0;
+const ratio=(a,b,k=1)=>isnum(a)&&isnum(b)&&b>0?k*a/b:null;
+const format=(v,t)=>!isnum(v)?'Não informado':t==='money'?money.format(v):t==='pct'?decimal.format(v)+'%':t==='roas'?decimal.format(v)+'×':integer.format(v);
+const delta=(a,b,t)=>!isnum(a)||!isnum(b)?'—':t==='pct'?(a-b>0?'+':'')+decimal.format(a-b)+' p.p.':b===0?a===0?'Sem variação':'Sem base anterior':((a-b)>0?'+':'')+decimal.format(100*(a-b)/b)+'%';
+const el=(tag,txt,cl)=>{const x=document.createElement(tag);if(txt!=null)x.textContent=txt;if(cl)x.className=cl;return x};
+const info=(n,title)=>{const s=el('section');s.append(el('div',n,'eyebrow'),el('h2',title));root.append(s);return s};
+const table=(s,label,headers,rows)=>{
+ const w=el('div',null,'scroll'),t=el('table'),h=el('thead'),hr=el('tr'),body=el('tbody');
+ w.tabIndex=0;w.setAttribute('role','region');w.setAttribute('aria-label',label);
+ t.append(el('caption',label));headers.forEach(v=>{const x=el('th',v);x.scope='col';hr.append(x)});h.append(hr);t.append(h);
+ rows.forEach(row=>{const tr=el('tr');row.forEach((v,i)=>{const x=el(i?'td':'th',v);if(!i)x.scope='row';tr.append(x)});body.append(tr)});t.append(body);w.append(t);s.append(w);
+};
+const measures=x=>{const z=x??{};return {...z,ctr:ratio(z.linkClicks,z.impressions,100),cpc:ratio(z.spend,z.linkClicks),siteConversion:ratio(z.verifiedOrders,z.siteVisits,100),roas:ratio(z.verifiedPaidRevenue,z.spend),cpa:ratio(z.spend,z.verifiedPaidOrders)}};
+const kpi=[
+ ['spend','Investimento em mídia','money'],['reach','Alcance','num'],['impressions','Impressões','num'],['linkClicks','Cliques no link','num'],['ctr','CTR do link','pct'],['cpc','CPC do link','money']
+];
+const funnel=[['siteClicks','Cliques no link para o site','num'],['siteVisits','Visualizações da página de destino','num'],['productViews','Visualizações de produtos','num'],['addToCart','Adições ao carrinho','num'],['checkout','Checkouts iniciados','num'],['metaPurchases','Eventos de compra registrados no Meta','num'],['verifiedOrders','Compras confirmadas pela loja','num'],['verifiedPaidOrders','Compras confirmadas atribuíveis à mídia','num'],['verifiedPaidRevenue','Receita confirmada atribuível à mídia','money'],['cpa','CPA confirmado de mídia','money'],['roas','ROAS confirmado de mídia','roas']];
+const reportRow=(x,a,b)=>[x[1],format(a[x[0]],x[2]),format(b[x[0]],x[2]),delta(a[x[0]],b[x[0]],x[2])];
+if(!d?.current||!d?.prior){
+  const s=info('01 / Situação','Aguardando os dados do período.');
+  s.append(el('p','Modelo de relatório, sem resultados publicados. Nenhum valor ausente foi tratado como zero.','panel'));
+}else{
+ document.querySelector('#headline').textContent=d.headline||'Comparação entre duas semanas completas.';
+ const a=measures(d.current),b=measures(d.prior),af=measures(d.current.site),bf=measures(d.prior.site);
+ const s=info('01 / O período em números','Visão geral.');
+ table(s,'Indicadores da conta',['Indicador','20 a 26/11','13 a 19/11','Variação'],kpi.filter(x=>isnum(a[x[0]])||isnum(b[x[0]])).map(x=>reportRow(x,a,b)));
+ const c=info('02 / Distribuição de verba','Onde o investimento foi aplicado.');
+ const campaigns=Array.isArray(d.campaigns)?d.campaigns:[];
+ if(campaigns.length)table(c,'Campanhas e objetivos',['Campanha','Gasto atual','Gasto anterior','% da verba atual','% da verba anterior','Cliques atuais','Cliques anteriores'],campaigns.map(x=>[x.name,format(x.current?.spend,'money'),format(x.prior?.spend,'money'),format(ratio(x.current?.spend,a.spend,100),'pct'),format(ratio(x.prior?.spend,b.spend,100),'pct'),format(x.current?.linkClicks,'num'),format(x.prior?.linkClicks,'num')]));
+ else c.append(el('p','Detalhamento por campanha não informado.','panel'));
+ const f=info('03 / Campanhas de site','Da visita à intenção.');
+ table(f,'Somente campanhas para o e-commerce',['Etapa','20 a 26/11','13 a 19/11','Variação'],funnel.map(x=>reportRow(x,af,bf)));
+ f.append(el('p','Eventos do Meta Ads não são pessoas únicas nem equivalem a vendas confirmadas. Receita, CPA e ROAS exigem validação de pedidos atribuíveis à mídia.','caption'));
+ const i=info('04 / Leitura de performance','O que mudou.');
+ const cards=el('div',null,'cards');
+ for(const x of (Array.isArray(d.insights)?d.insights:[])){const p=el('article',null,'card');p.append(el('h3',x.title),el('p',x.body));cards.append(p)}
+ if(cards.childElementCount)i.append(cards);else i.append(el('p','Leitura de performance não informada.','panel'));
+ const n=info('05 / Próximos passos','Onde concentrar os testes.');
+ const list=el('ol',null,'panel');for(const x of (Array.isArray(d.actions)?d.actions:[]))list.append(el('li',x));if(list.childElementCount)n.append(list);else n.append(el('p','Próximos passos não informados.','panel'));
+ if(d.method)n.append(el('p',d.method,'caption'));
+}
+</script>
+</body>
+</html>
